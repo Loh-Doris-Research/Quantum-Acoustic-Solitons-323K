@@ -1,8 +1,8 @@
 # Quantum-Chemical Benchmark Datasets: Melatonin & Luzindole
 
 **Author/Source:** Prof. Annia Galano  
-**Calculations for:** *Quantum-Acoustic Solitons at T = 323.15 K* (Loh, Galano, Reiter, 2026)  
-**Primary Temperature:** *T* = 323.15 K (unless noted otherwise for rate constants at 298.15 K)
+**Calculations for:** *A Bipartite Quantum-Acoustic Architecture Stabilizes Multi-Exciton Solitons at 323 K* (Loh, Galano, Reiter, 2026)  
+**Primary Temperature:** *T* = 323.15 K (except QM-ORSA radical-scavenging rate constants at 298.15 K, which provide conservative lower bounds at 323.15 K)
 
 ---
 
@@ -43,10 +43,10 @@ Solvent Models: Standard SMD implicit solvation continuum.
 
 ## 2. Oriented External Electric Field (OEEF) Response
 
-### Table 1B. Melatonin OEEF Response in Pentylethanoate (SMD Continuum)
-Applied Gaussian electric field parameter *Z* in units of 10<sup>−4</sup> a.u. (1 a.u. = 514.22 V/nm; *Z* = −20 to +150 spans −1.03 to +7.71 V/nm).
+### Table 1B (a). Melatonin & Luzindole OEEF Response in Pentylethanoate (SMD Continuum)
+Applied Gaussian finite-field parameter *Z* (`Field=Z+N`) in units of 10<sup>−4</sup> a.u. (1 a.u. = 514.22 V/nm; *Z* = ±20 corresponds to ±1.03 V/nm, *Z* = +60 to +3.09 V/nm, *Z* = +130 to +6.68 V/nm, and *Z* = +150 to +7.71 V/nm).
 
-#### PBE1PBE / aug-cc-pVDZ
+#### Melatonin — PBE1PBE / aug-cc-pVDZ
 | Field Vector (*Z*) | Dipole Extended (D) | Dipole Folded (D) | Total *E*<sub>ext</sub> (Hartree) | Total *E*<sub>fold</sub> (Hartree) | Δ*E*<sub>ext–fold</sub> (kcal/mol) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | *Z* = 0 | 6.84 | 7.00 | −764.23489 | −764.22998 | −3.08 |
@@ -56,7 +56,7 @@ Applied Gaussian electric field parameter *Z* in units of 10<sup>−4</sup> a.u.
 | *Z* = +100 | 14.95 | 15.26 | −764.27764 | −764.27347 | −2.62 |
 | *Z* = +150 | 19.19 | 19.82 | −764.31119 | −764.30783 | −2.11 |
 
-#### SP aug-cc-pVTZ // PBE1PBE/aug-cc-pVDZ Geometries
+#### Melatonin — SP aug-cc-pVTZ // PBE1PBE/aug-cc-pVDZ Geometries
 | Field Vector (*Z*) | Dipole Extended (D) | Dipole Folded (D) | Total *E*<sub>ext</sub> (Hartree) | Total *E*<sub>fold</sub> (Hartree) | Δ*E*<sub>ext–fold</sub> (kcal/mol) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | *Z* = 0 | 6.83 | 6.98 | −764.40176 | −764.39613 | −3.54 |
@@ -65,42 +65,66 @@ Applied Gaussian electric field parameter *Z* in units of 10<sup>−4</sup> a.u.
 | *Z* = +50 | 10.86 | 11.01 | −764.41900 | −764.41368 | −3.34 |
 | *Z* = +100 | 14.96 | 15.26 | −764.44415 | −764.43935 | −3.01 |
 
-#### SOGGA11X / aug-cc-pVDZ
+#### Melatonin — SOGGA11X / aug-cc-pVDZ
 | Field Vector (*Z*) | Dipole Extended (D) | Dipole Folded (D) | Total *E*<sub>ext</sub> (Hartree) | Total *E*<sub>fold</sub> (Hartree) | Δ*E*<sub>ext–fold</sub> (kcal/mol) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| *Z* = 0 | 6.90 | 7.00 | −764.90153 | −764.89651 | −3.15 |
+| *Z* = 0 | 6.90 | 7.09 | −764.90153 | −764.89651 | −3.15 |
 | *Z* = −20 | 5.27 | 5.50 | −764.89674 | −764.89154 | −3.27 |
 | *Z* = +20 | 8.48 | 8.67 | −764.90757 | −764.90269 | −3.06 |
 | *Z* = +50 | 10.87 | 11.06 | −764.91899 | −764.91433 | −2.92 |
 | *Z* = +100 | 14.90 | 15.21 | −764.94431 | −764.94011 | −2.63 |
 | *Z* = +150 | 19.08 | 19.76 | −764.97769 | −764.97442 | −2.05 |
 
+#### Luzindole — PBE1PBE / aug-cc-pVDZ
+*Note: Adiabatic stepwise field ramping converged through Z = +130 (+6.68 V/nm) for the extended conformer and Z = +60 (+3.09 V/nm) for the folded conformer before reaching SCF/geometry optimization limits.*
+
+| Field Vector (*Z*) | Dipole Extended (D) | Dipole Folded (D) | Total *E*<sub>ext</sub> (Hartree) | Total *E*<sub>fold</sub> (Hartree) | Δ*E*<sub>ext–fold</sub> (kcal/mol) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| *Z* = 0 | 7.53 | 7.73 | −919.90669 | −919.90149 | −3.26 |
+| *Z* = −10 | 6.43 | 6.78 | −919.90396 | −919.89878 | −3.25 |
+| *Z* = +10 | 8.57 | 8.91 | −919.90986 | −919.90488 | −3.13 |
+| *Z* = +15 | 9.11 | 9.43 | −919.91160 | −919.90668 | −3.09 |
+| *Z* = +20 | 9.64 | 9.95 | −919.91345 | −919.90859 | −3.05 |
+| *Z* = +25 | 10.18 | 10.52 | −919.91539 | −919.91061 | −3.00 |
+| *Z* = +30 | 10.71 | 11.04 | −919.91745 | −919.91273 | −2.96 |
+| *Z* = +40 | 11.90 | 12.13 | −919.92199 | −919.91729 | −2.95 |
+| *Z* = +50 | 12.97 | 13.21 | −919.92687 | −919.92227 | −2.89 |
+| *Z* = +60 | 14.09 | 14.37 | −919.93219 | −919.92770 | −2.82 |
+| *Z* = +70 | 15.20 | — | −919.93794 | — | — |
+| *Z* = +80 | 16.30 | — | −919.94409 | — | — |
+| *Z* = +90 | 17.54 | — | −919.95080 | — | — |
+| *Z* = +100 | 18.66 | — | −919.95791 | — | — |
+| *Z* = +110 | 19.82 | — | −919.96547 | — | — |
+| *Z* = +120 | 21.04 | — | −919.97349 | — | — |
+| *Z* = +130 | 22.38 | — | −919.98208 | — | — |
+
 ---
 
-## 3. 1:1 Monomer-Water Complexation Energetics (*T* = 323.15 K)
+## 3. 1:1 Monomer–Water Complexation Energetics (*T* = 323.15 K)
 
 ### Table 1B (b). Enthalpies (Δ*H*) and Gibbs Free Energies (Δ*G*) in kcal/mol
+*Note: ΔG values correspond to raw Gaussian ideal-gas (1 atm) harmonic RRHO thermochemistry (which carries a +2.11 kcal/mol standard-state offset relative to the 1 M solution reference at 323.15 K, plus low-frequency librational RRHO entropy contributions).*
 
 #### Melatonin (Extended)
 | Interaction Site | PBE1PBE Δ*H* | PBE1PBE Δ*G* | SOGGA11X Δ*H* | SOGGA11X Δ*G* |
 | :--- | :---: | :---: | :---: | :---: |
 | **O1** (Amide Carbonyl) | −2.98 | +7.01 | −1.98 | +7.87 |
-| **O2** (Methoxy Oxygen) | −1.29 | +6.78 | −0.95 | +7.76 |
-| **N1** (Indole NH) | −0.92 | +7.42 | −0.31 | +7.06 |
-| **N2** (Amide NH) | −1.29 | +6.80 | −0.66 | +6.51 |
+| **O2** (C5-Methoxy Oxygen) | −1.29 | +6.78 | −0.95 | +7.76 |
+| **N1** (Amide NH) | −0.92 | +7.42 | −0.31 | +7.06 |
+| **N2** (Indole NH) | −1.29 | +6.80 | −0.66 | +6.51 |
 
 #### Luzindole (Extended)
 | Interaction Site | PBE1PBE Δ*H* | PBE1PBE Δ*G* | SOGGA11X Δ*H* | SOGGA11X Δ*G* |
 | :--- | :---: | :---: | :---: | :---: |
 | **O1** (Amide Carbonyl) | −2.32 | +6.95 | −1.40 | +8.77 |
-| **N1** (Indole NH) | −0.98 | +8.18 | −0.37 | +8.63 |
-| **N2** (Amide NH) | −1.92 | +8.08 | −1.18 | +8.73 |
+| **N1** (Amide NH) | −0.98 | +8.18 | −0.37 | +8.63 |
+| **N2** (Indole NH) | −1.92 | +8.08 | −1.18 | +8.73 |
 
 ---
 
 ## 4. Solvation Partition Coefficients (log *P*)
 
-### Table 2A. Calculated Octanol-Water Partition Coefficients
+### Table 2A. Calculated Octanol–Water Partition Coefficients
 Experimental reference: log *P*<sub>exp</sub> = 1.18 ± 0.12 (Johns, *J. Bioanal. Biomed.* 2011).
 
 | Level of Theory / Protocol | Melatonin (Ext) | Melatonin (Fold) | Luzindole (Ext) | Luzindole (Fold) |
