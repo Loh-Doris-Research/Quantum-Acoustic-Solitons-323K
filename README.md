@@ -24,10 +24,10 @@ This repository provides reproducible code and benchmark datasets supporting the
 
 | File | Manuscript Target | Description |
 | :--- | :--- | :--- |
-| `Figure1_DFT_Benchmarks.ipynb` | **Figure 1** (Sec. II.D) | Generates vector `Figure1.pdf`: melatonin OEEF dipole/energy curves, 1:1 H<sub>2</sub>O H-bond enthalpies (melatonin vs. luzindole), vertical SMD log *P*<sub>vert</sub>, and NBO halogen-bond *E*<sup>(2)</sup> inset. |
-| `Solitons_QuTiP_V4.ipynb` | **Figure 2** (Sec. III.B) | Electrostrictive pinning profile, *M* = 3 dimer spectrum, exact filtered spectral quadrature *γ*(*φ*, 323 K), and 136 × 136 QuTiP Lindblad master equation dynamics (*τ*<sub>c</sub> = 42.6 fs α-helix; 42.5 fs 3<sub>10</sub>-helix). |
-| `Parameter_Space_Robustness_Scan.ipynb` | **Figure 3** (Sec. III.B) | Generates 2D (*φ*, *T*) coherence phase diagram, single-quantum Stark–polaron trap depth vs. dipole moment, and cooperative three-exciton spatial localization fidelity (*P*<sub>15</sub> + *P*<sub>16</sub> = 0.88, IPR = 0.39–0.40). |
-| `data/galano_dft_smd_oeef_nbo_benchmarks.md` | **Table I & Secs. II.D, IV.B, V.A** | Summary tables of all DFT/SMD, OEEF, 1:1 H<sub>2</sub>O H-bond, vertical log *P*, QM-ORSA, and NBO halogen-bond computational benchmarks. |
+| `Figure1_DFT_SMD_Benchmarks.ipynb` | **Figure 1** (Sec. II.D) | Generates vector `Figure1.pdf` and 600 DPI `Figure1.png`: melatonin OEEF dipole/energy curves, 1:1 H<sub>2</sub>O H-bond enthalpies (melatonin vs. luzindole), vertical SMD log *P*<sub>vert</sub>, and NBO halogen-bond *E*<sup>(2)</sup> inset. |
+| `Figure2_QuTiP_Soliton_Dynamics.ipynb` | **Figure 2** (Sec. III.B) | Generates vector `Figure2.pdf` and 600 DPI `Figure2.png`: electrostrictive pinning profile, *M* = 3 dimer spectrum, exact filtered spectral quadrature *γ*(*φ*, 323 K), and 136 × 136 QuTiP Lindblad master equation dynamics (*τ*<sub>c</sub> = 42.6 fs α-helix; 42.5 fs 3<sub>10</sub>-helix). |
+| `Figure3_Parameter_Space_Robustness.ipynb` | **Figure 3** (Sec. III.B) | Generates vector `Figure3.pdf` and 600 DPI `Figure3.png`: 2D (*φ*, *T*) coherence phase diagram, single-quantum Stark–polaron trap depth and local barrier retention index vs. dipole moment, and cooperative three-exciton spatial localization fidelity (*P*<sub>15</sub> + *P*<sub>16</sub> = 0.88, IPR = 0.39). |
+| `data/galano_dft_smd_oeef_nbo_benchmarks.md` | **Table I & Secs. II.D, IV.B, V.A** | Summary tables of all DFT/SMD, OEEF (melatonin and luzindole), 1:1 H<sub>2</sub>O H-bond, vertical log *P*, QM-ORSA, and NBO halogen-bond computational benchmarks. |
 
 ---
 
@@ -53,5 +53,5 @@ If you use these simulation scripts or benchmark datasets, please cite the manus
 
 ## License & Contact
 
-* **Code & Data Availability:** Openly available on GitHub and permanently archived on Zenodo for peer review and reproducibility.
+* **Code & Data Availability:** Openly available on GitHub and permanently archived on Zenodo for peer review and reproducibility. Python simulation notebooks are licensed under the MIT License; benchmark datasets are licensed under CC-BY-4.0.
 * **Corresponding Author:** Doris Loh — [lohdoris23@gmail.com](mailto:lohdoris23@gmail.com) | ORCID: [0000-0002-1693-4081](https://orcid.org/0000-0002-1693-4081)
